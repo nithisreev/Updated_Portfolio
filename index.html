@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Portfolio of Nithisree V, B.Tech Information Technology student and aspiring software developer." />
+  <meta name="theme-color" content="#090909" />
+  <title>Nithisree V | Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="#home" aria-label="Nithisree V home">NV<span>.</span></a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+    <nav class="nav" id="navMenu">
+      <a href="#about">About</a><a href="#skills">Skills</a><a href="#certificates">Certificates</a>
+      <a href="#projects">Projects</a><a href="#achievements">Achievements</a><a href="#contact" class="nav-contact">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero section" id="home">
+      <div class="hero-copy">
+        <p class="eyebrow"><span></span> B.TECH INFORMATION TECHNOLOGY</p>
+        <h1>Building ideas<br />into <em>impact.</em></h1>
+        <p class="hero-intro">Hello, I'm <strong>Nithisree V</strong> — an aspiring software developer exploring programming, technology, and practical problem-solving.</p>
+        <div class="hero-actions">
+          <a class="button button-gold" href="#projects">Explore my work <span>↗</span></a>
+          <a class="text-link" href="#contact">Get in touch</a>
+        </div>
+        <div class="hero-meta"><span>Based in Coimbatore, India</span><span class="meta-dot"></span><span>First-year student</span></div>
+      </div>
+      <div class="hero-visual">
+        <div class="portrait-frame"><img src="assets/profile-photo.webp" alt="Portrait of Nithisree V" /></div>
+        <div class="portrait-caption"><span>THE PERSON BEHIND THE PROJECTS</span><b>Nithisree V</b></div>
+        <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+      </div>
+      <div class="hero-index">01 <span>/ 06</span></div>
+    </section>
+
+    <section class="section about-section" id="about">
+      <div class="section-heading"><p class="eyebrow">01 — A LITTLE INTRODUCTION</p><h2>Curious mind.<br /><em>Continuous learner.</em></h2></div>
+      <div class="about-content">
+        <p class="large-copy">I'm a first-year B.Tech Information Technology student at <strong>KPR Institute of Engineering and Technology</strong>, interested in software development and practical problem-solving.</p>
+        <p>I'm exploring programming through Python and C, learning how technology can address everyday challenges, and building my understanding through projects, workshops, and hackathons.</p>
+        <div class="education-card"><span class="card-label">EDUCATION</span><h3>KPR Institute of Engineering and Technology</h3><p>B.Tech — Information Technology · First Year</p><p class="muted">Expected graduation: 2030 · Coimbatore, Tamil Nadu</p></div>
+      </div>
+    </section>
+
+    <section class="section skills-section" id="skills">
+      <div class="section-heading"><p class="eyebrow">02 — WHAT I'M LEARNING</p><h2>Skills & <em>tools.</em></h2></div>
+      <div class="skills-grid">
+        <article class="skill-card"><span class="skill-number">01</span><div class="skill-icon">Py</div><h3>Python</h3><p>Beginner</p><div class="skill-line"><span style="width:35%"></span></div></article>
+        <article class="skill-card"><span class="skill-number">02</span><div class="skill-icon">C</div><h3>C Programming</h3><p>Beginner</p><div class="skill-line"><span style="width:35%"></span></div></article>
+        <article class="skill-card"><span class="skill-number">03</span><div class="skill-icon">⌘</div><h3>Visual Studio Code</h3><p>Development tool</p><div class="skill-line"><span style="width:65%"></span></div></article>
+        <article class="skill-card"><span class="skill-number">04</span><div class="skill-icon">✳</div><h3>Canva</h3><p>Design tool</p><div class="skill-line"><span style="width:65%"></span></div></article>
+      </div>
+      <p class="small-note">Skill levels reflect the experience stated in my current resume.</p>
+    </section>
+
+    <section class="section certificates-section" id="certificates">
+      <div class="section-heading"><p class="eyebrow">03 — LEARNING MILESTONES</p><h2>Certificates & <em>workshops.</em></h2><p class="section-subtitle">A collection of courses, technical workshops, and events I've taken part in.</p></div>
+      <div class="filter-row" role="group" aria-label="Filter certificates">
+        <button class="filter-btn active" data-filter="all">All</button><button class="filter-btn" data-filter="course">Courses</button><button class="filter-btn" data-filter="workshop">Workshops</button><button class="filter-btn" data-filter="event">Events</button>
+      </div>
+      <div class="certificate-grid">
+        <article class="certificate-card" data-category="course"><a class="certificate-image" href="assets/mathworks-statistics-onramp.png" target="_blank" rel="noreferrer"><img src="assets/mathworks-statistics-onramp.png" alt="MathWorks Statistics Onramp certificate"/><span>View certificate ↗</span></a><div class="certificate-info"><span class="tag">COURSE</span><h3>Statistics Onramp</h3><p>MathWorks Training Services</p><small>22 December 2026</small></div></article>
+        <article class="certificate-card" data-category="course"><a class="certificate-image" href="assets/cisco-iot.png" target="_blank" rel="noreferrer"><img src="assets/cisco-iot.png" alt="Cisco Introduction to IoT certificate"/><span>View certificate ↗</span></a><div class="certificate-info"><span class="tag">COURSE</span><h3>Introduction to IoT and Digital Transformation</h3><p>Cisco Networking Academy</p><small>21 December 2026</small></div></article>
+        <article class="certificate-card" data-category="course"><a class="certificate-image" href="assets/aws-cloud-practitioner.png" target="_blank" rel="noreferrer"><img src="assets/aws-cloud-practitioner.png" alt="AWS Cloud Practitioner Essentials certificate"/><span>View certificate ↗</span></a><div class="certificate-info"><span class="tag">COURSE</span><h3>AWS Cloud Practitioner Essentials</h3><p>AWS Training & Certification</p><small>22 December 2026</small></div></article>
+        <article class="certificate-card" data-category="workshop"><a class="certificate-image" href="assets/caee-foc-workshop.png" target="_blank" rel="noreferrer"><img src="assets/caee-foc-workshop.png" alt="CAEE FOC Motor Drive workshop certificate"/><span>View certificate ↗</span></a><div class="certificate-info"><span class="tag">WORKSHOP</span><h3>Sensorless PMSM Field-Oriented Control</h3><p>Centre for Automotive Embedded Engineering</p><small>2-day workshop · Assessment passed</small></div></article>
+        <article class="certificate-card" data-category="workshop"><a class="certificate-image" href="assets/caee-can-workshop.png" target="_blank" rel="noreferrer"><img src="assets/caee-can-workshop.png" alt="CAEE CAN communication and safety workshop certificate"/><span>View certificate ↗</span></a><div class="certificate-info"><span class="tag">WORKSHOP</span><h3>CAN/CAN-FD Communication & Safety</h3><p>Centre for Automotive Embedded Engineering</p><small>2-day workshop · Assessment passed</small></div></article>
+        <article class="certificate-card" data-category="event"><a class="certificate-image" href="assets/project-expo-first-prize.jpeg" target="_blank" rel="noreferrer"><img src="assets/project-expo-first-prize.jpeg" alt="Project Expo first prize certificate"/><span>View certificate ↗</span></a><div class="certificate-info"><span class="tag">ACHIEVEMENT</span><h3>First Prize — Project Expo</h3><p>Trash 2 Treasure · KPR Institute</p><small>7 September 2026</small></div></article>
+        <article class="certificate-card" data-category="event"><a class="certificate-image" href="assets/fintech-hackathon.jpeg" target="_blank" rel="noreferrer"><img src="assets/fintech-hackathon.jpeg" alt="E-Summit 26 Fintech Hackathon participation certificate"/><span>View certificate ↗</span></a><div class="certificate-info"><span class="tag">EVENT</span><h3>Fintech Hackathon</h3><p>E-Summit ’26 · PSG College of Arts & Science</p><small>29 September 2026 · Participation</small></div></article>
+        <article class="certificate-card" data-category="event"><a class="certificate-image" href="assets/fusion-2026.jpeg" target="_blank" rel="noreferrer"><img src="assets/fusion-2026.jpeg" alt="Fusion 2026 hardware hackathon participation certificate"/><span>View certificate ↗</span></a><div class="certificate-info"><span class="tag">EVENT</span><h3>Fusion 2026 — 24-Hours Hardware Hackathon</h3><p>Theme 9: Smart Home and Consumer Electronics</p><small>4–5 December 2026 · Participation</small></div></article>
+      </div>
+    </section>
+
+    <section class="section projects-section" id="projects">
+      <div class="section-heading"><p class="eyebrow">04 — SELECTED WORK</p><h2>Projects in <em>progress.</em></h2><p class="section-subtitle">Ideas and concepts that reflect my interest in building useful technology.</p></div>
+      <div class="project-list">
+        <article class="project-card"><div class="project-count">01</div><div class="project-main"><span class="tag">SMART HOME CONCEPT</span><h3>LIFEVAULT</h3><p>A smart-home ventilation system concept focused on improving indoor air circulation and supporting a more comfortable living environment.</p><div class="project-tags"><span>Smart Home</span><span>Hardware Concept</span></div></div><a class="project-link" href="https://github.com/nithisreev" target="_blank" rel="noreferrer" aria-label="Visit GitHub">↗</a></article>
+        <article class="project-card"><div class="project-count">02</div><div class="project-main"><span class="tag">API CONCEPT</span><h3>GigCredit</h3><p>A project concept exploring how API-based services could help gig workers access loan opportunities when they have limited credit history.</p><div class="project-tags"><span>FinTech</span><span>API Concept</span></div></div><a class="project-link" href="https://github.com/nithisreev" target="_blank" rel="noreferrer" aria-label="Visit GitHub">↗</a></article>
+      </div>
+      <p class="small-note">Project descriptions are based on the current resume. Add individual repository links when each project is published.</p>
+    </section>
+
+    <section class="section achievements-section" id="achievements">
+      <div class="section-heading"><p class="eyebrow">05 — BEYOND THE CLASSROOM</p><h2>Experiences & <em>recognition.</em></h2></div>
+      <div class="timeline">
+        <article><span class="timeline-date">2026</span><div><h3>First Prize — Project Expo</h3><p>Recognized for the project “Trash 2 Treasure” at KPR Institute of Engineering and Technology.</p></div></article>
+        <article><span class="timeline-date">2026</span><div><h3>Hackathon Participation</h3><p>Participated in Smart India Hackathon, E-Summit, and Fusion Hackathon, as listed in my resume.</p></div></article>
+        <article><span class="timeline-date">NOV 2026</span><div><h3>Industrial Visit — Swadeshi U</h3><p>Observed product manufacturing processes and learned how engineering disciplines work together in industrial operations.</p></div></article>
+        <article><span class="timeline-date">ONGOING</span><div><h3>Arts and Craft Club</h3><p>Member.</p></div></article>
+      </div>
+    </section>
+
+    <section class="section resume-section" id="resume">
+      <div class="resume-copy"><p class="eyebrow">06 — MORE ABOUT MY JOURNEY</p><h2>My resume,<br /><em>one click away.</em></h2><p>View or save a copy of my current resume.</p><a class="button button-gold" href="assets/resume-preview.jpeg" download="Nithisree-V-Resume.jpeg">Download resume <span>↓</span></a><p class="small-note">This download is the resume image currently provided. Replace it with your PDF resume when available.</p></div>
+      <a class="resume-preview" href="assets/resume-preview.jpeg" target="_blank" rel="noreferrer"><img src="assets/resume-preview.jpeg" alt="Preview of Nithisree V resume"/><span>Open resume ↗</span></a>
+    </section>
+
+    <section class="contact-section section" id="contact">
+      <p class="eyebrow">LET'S CONNECT</p><h2>Have an idea?<br /><em>Let's talk.</em></h2><p class="contact-intro">I'm open to learning opportunities, collaborations, and conversations about technology.</p>
+      <a class="email-link" href="mailto:nithisreev@gmail.com">nithisreev@gmail.com <span>↗</span></a>
+      <div class="social-links"><a href="https://www.linkedin.com/in/nithisree-venkatesh-381321459" target="_blank" rel="noreferrer">LinkedIn ↗</a><a href="https://github.com/nithisreev" target="_blank" rel="noreferrer">GitHub ↗</a></div>
+    </section>
+  </main>
+
+  <footer class="footer"><a class="brand" href="#home">NV<span>.</span></a><p>Designed & built with curiosity.</p><p>© <span id="year"></span> Nithisree V</p></footer>
+  <script src="script.js"></script>
+</body>
+</html>
